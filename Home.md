@@ -2,6 +2,25 @@ This is the wiki page for Ryan Denniston where my Course Journal can be found.
 
 # Journal
 
+## Entry 2 - General Course Prep and R Refresher
+
+Estimated Time: 3hrs
+
+### Objective 
+* Do tasks in Plagiarism unit
+* Review some R units as necessary
+
+### Procedure
+* Read the plagiarism unit and U of T writing centre's plagiarism advice
+
+### Results
+
+#### Reference Examples 
+* In accordance to the method described by Smith et al.(2013)...
+* `# the following 3 lines based on code by user JaneDoe123 on StackOverflow`
+* The following paragraphs were retrieved from John Smith's Journal: "blah blah blah"
+
+
 ## Entry 1 - Course Set Up
 
 ### Objective
