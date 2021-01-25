@@ -12,6 +12,7 @@ Estimated Time: 3hrs
 
 ### Procedure
 * Read the plagiarism unit and U of T writing centre's plagiarism advice
+* Read unit on R scalars
 
 ### Results
 
@@ -19,6 +20,9 @@ Estimated Time: 3hrs
 * In accordance to the method described by Smith et al.(2013)...
 * `# the following 3 lines based on code by user JaneDoe123 on StackOverflow`
 * The following paragraphs were retrieved from John Smith's Journal: "blah blah blah"
+
+### Conclusions
+* must always acknowledge when ideas come from somewhere else
 
 
 ## Entry 1 - Course Set Up
