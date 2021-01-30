@@ -2,6 +2,8 @@ This is the wiki page for Ryan Denniston where my Course Journal can be found.
 
 # Journal
 
+[Assignment 1 - Initial Data set selection and initial Processing]
+
 ## Entry 2 - General Course Prep and R Refresher + Plagiarism Unit
 
 Estimated Time: 3hrs
