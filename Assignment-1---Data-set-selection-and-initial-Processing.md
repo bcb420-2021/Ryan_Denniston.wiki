@@ -1,1 +1,6 @@
-# Assignment 1 - Data set selection and initial Processing
+# Part 1 Selection of Expression Dataset
+
+## Objective
+* Find experimental data to process and analyze
+
+## Procedure
