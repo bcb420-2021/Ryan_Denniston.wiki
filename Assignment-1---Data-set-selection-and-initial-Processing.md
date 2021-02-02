@@ -1,6 +1,6 @@
 # Part 1 Selection of Expression Dataset
 
-R Notebook [https://github.com/bcb420-2021/Ryan_Denniston/blob/main/BCB420_A1.Rmd]
+[R Notebook](https://github.com/bcb420-2021/Ryan_Denniston/blob/main/BCB420_A1.Rmd)
 
 ## Objective
 * Find experimental data to process and analyze
