@@ -1,4 +1,7 @@
 # Part 1 Selection of Expression Dataset
+Estimated Time: 2 hrs
+Actual Time: 6 hrs
+Jan. 30 - Feb 2
 
 [R Notebook](https://github.com/bcb420-2021/Ryan_Denniston/blob/main/BCB420_A1.Rmd)
 
