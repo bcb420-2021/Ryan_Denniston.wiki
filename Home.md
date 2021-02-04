@@ -6,6 +6,8 @@ This is the wiki page for Ryan Denniston where my Course Journal can be found.
 
 [Course Set Up](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Course-Set-Up)
 
+[General Course Prep and R Refresher Plagiarism Unit](https://github.com/bcb420-2021/Ryan_Denniston/wiki/General-Course-Prep-and-R-Refresher---Plagiarism-Unit)
+
 ## Entry 2 - General Course Prep and R Refresher + Plagiarism Unit
 
 Estimated Time: 3hrs
