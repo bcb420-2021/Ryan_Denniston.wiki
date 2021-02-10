@@ -17,8 +17,8 @@ Jan. 30 - Feb 2
 * copied R notebook from docker using docker cp bcb420cont1:\home\rstudio\BCB420\BCB420_A1.Rmd C:\Users\Ryan\documents\BCB420
 
 ## Results
-* found RNA-seq data from epithelial cells of smoker, will keep for now but will keep looking for a more interesting dataset https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162902
-* found better dataset on neural stem cells https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84166
+
+* changed dataset to a different neural stem cell dataset due to insufficient number of replicates for the other neural stem cell experiment: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74201
 
 ## Conclusions
 * GEOmetadb can be a more effective tool for searching for datasets meeting specific requirements than the GEO webpage
