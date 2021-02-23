@@ -1,4 +1,4 @@
-# Part 1 Selection of Expression Dataset
+# Part 1: Selection of Expression Dataset
 Estimated Time: 2 hrs
 Actual Time: 6 hrs
 Jan. 30 - Feb 2
@@ -22,3 +22,23 @@ Jan. 30 - Feb 2
 
 ## Conclusions
 * GEOmetadb can be a more effective tool for searching for datasets meeting specific requirements than the GEO webpage
+* Using data from GSE74201
+
+# Part 2: Dataset Normalization
+Estimated Time:  1hr
+Actual Time: 4hrs
+Feb. 19-21
+
+## Objective
+* Normalize the RNA-seq data
+
+## Procedure
+* Created categories for each treatment so that edgeR can tell which samples were for distinct conditions.
+* Normalized Data using edgeR and generated PCA plot showing the distance between the samples
+* Compared normalization techniques and results to those used in one of the associated papers(Genomic Analysis Reveals Disruption of Striatal Neuronal Development and Therapeutic Targets in Human Huntington's Disease Neural Stem Cells by Ring et al.(2015)
+
+## Results
+* PCA analysis shows significant differences in gene expression between the corrected and diseased NSC cells but not between the corrected and diseased iPSCs, which is consistent with the findings in the associated papers(Ring et al., 2015).
+
+## Conclusions
+* Results appear to be consistent with original papers.
