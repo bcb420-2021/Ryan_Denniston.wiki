@@ -24,30 +24,10 @@ Jan. 30 - Feb 2
 * GEOmetadb can be a more effective tool for searching for datasets meeting specific requirements than the GEO webpage
 * Using data from GSE74201
 
-# Part 3: Dataset Normalization
-Estimated Time: 2hr
-Actual Time: 5hrs
-Feb. 19-21
-
-## Objective
-* Verify that the original gene symbols in the supplemental files are correct and up to date
-
-## Procedure
-* Used the R package HGNChelper to check that the current gene symbols are correct, since the supplementary data file didn't have any ensembl ids associated with the genes.
-* Identified genes that didn't map to unique symbols
-
-## Results
-* Around 409 genes didn't map to any symbol, about 22 didn't map to unique symbols
-* Created one output file with only the gene names that mapped to up to date symbols, and another with all genes
-
-## Conclusions
-* Genes starting with LOC often don't map to symbols, and excel can automatically convert some gene names to dates
-* 
-
 # Part 2: Dataset Normalization
-Estimated Time:  2hr
-Actual Time: 5hrs
-Feb. 21-23
+Estimated Time: 1hr
+Actual Time: 4hrs
+Feb. 19-21
 
 ## Objective
 * Normalize the RNA-seq data
@@ -62,3 +42,24 @@ Feb. 21-23
 
 ## Conclusions
 * Results appear to be consistent with original papers.
+
+# Part 3: HGNC Symbol Verification
+Estimated Time:  2hr
+Actual Time: 5hrs
+Feb. 21-23
+
+## Objective
+* Verify that the original gene symbols in the supplemental files are correct and up to date
+
+## Procedure
+* Used the R package HGNChelper to check that the current gene symbols are correct, since the supplementary data file didn't have any ensembl ids associated with the genes.
+* Identified genes that didn't map to unique symbols
+
+## Results
+* Around 409 genes didn't map to any symbol, about 22 didn't map to unique symbols
+* Created one output file with only the gene names that mapped to up to date symbols, and another with all genes
+
+## Conclusions
+* Genes starting with LOC often don't map to symbols, and excel can automatically convert some gene names to dates
+
+
