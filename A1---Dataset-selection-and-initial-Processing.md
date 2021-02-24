@@ -1,6 +1,8 @@
 # Part 1: Selection of Expression Dataset
 Estimated Time: 2 hrs
+
 Actual Time: 6 hrs
+
 Jan. 30 - Feb 2
 
 [R Notebook](https://github.com/bcb420-2021/Ryan_Denniston/blob/main/BCB420_A1.Rmd)
@@ -28,7 +30,9 @@ Jan. 30 - Feb 2
 
 # Part 2: Dataset Normalization
 Estimated Time: 1hr
+
 Actual Time: 4hrs
+
 Feb. 19-21
 
 ## Objective
@@ -47,7 +51,9 @@ Feb. 19-21
 
 # Part 3: HGNC Symbol Verification
 Estimated Time:  2hr
+
 Actual Time: 5hrs
+
 Feb. 21-23
 
 ## Objective
