@@ -1,3 +1,5 @@
+#STRING
+
 March 2, 2021
 
 Estimated time: 30mins
@@ -8,22 +10,19 @@ Actual time: 15mins
 * Find an annotation resource or database for genes other than GO or reactome
 
 ## Procedure
-* Searched for gene annotation databases with google
-* examined gene annotation sources listed by ensembl at the following link: https://m.ensembl.org/info/genome/genebuild/annotation_sources.html
+* Searched for gene annotation databases with google, including familiar databases from previous courses and projects
 
 ## Results
-* Rfam is an interesting resource with information on the secondary structure and family membership of non-coding RNAs (link - http://rfam.xfam.org/)
-* ftp link: ftp://ftp.ebi.ac.uk/pub/databases/Rfam
-* all Rfam database files can be obtained in various SQL file formats such as ddl and others.
-* Rfam files specifying the seed alignments of representative RNAs for different families can be downloaded STOCKHOLM format.
-* Rfam is a database that is periodically updated. It was originally published in 2003 (see references)
-* One example of annotation information provided by Rfam is the clan an or family ncRNA might belong to. For example, snoRNA26, snoRNA27, and other RNAs belong to clan CL00032. 
+* STRING is a database that contains data on protein protein interactions for given protein coding genes (link - https://string-db.org/cgi/input?sessionId=inputgtsessionId&input_page_show_search=on)
+* STRING also finds pathways that the query protein and interacting proteins may be involved in
+* Data is found in text files, with columns 1 and 2 specifying the ensembl ids of the genes for the interacting proteins, and the 3rd column is a score indicating how strong the evidence of interaction is.
+* There is also an R package called STRINGdb for retreiving data from this database
+* STRING is updated on a regular basis
+* The most recent version of this database was published in 2019
 
 ## Conclusions
 * some annotation sources are specific to certain types of transcripts
 * some annotation sources may be easier to retrieve data from than others
 
 ## References
-Ensembl. (2021, February). Sources of data for gene annotation. Retrieved March 02, 2021, from https://m.ensembl.org/info/genome/genebuild/annotation_sources.html
-
-Griffiths-Jones, S., Bateman, A., Marshall, M., Khanna, A., &amp; Eddy, S. R. (2003). Rfam: An RNA family database. Nucleic Acids Research, 31(1), 439-441. doi:10.1093/nar/gkg006
+Szklarczyk, D., Gable, A. L., Lyon, D., Junge, A., Wyder, S., Huerta-Cepas, J., . . . Mering, C. (2018). String v11: Protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets. Nucleic Acids Research, 47(D1). doi:10.1093/nar/gky1131
