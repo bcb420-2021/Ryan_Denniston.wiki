@@ -12,7 +12,7 @@ Actual time: 15mins
 * examined gene annotation sources listed by ensembl at the following link: https://m.ensembl.org/info/genome/genebuild/annotation_sources.html
 
 ## Results
-* Rfam is an interesting resource with information on the secondary structure and function of non-coding RNAs (link - http://rfam.xfam.org/)
+* Rfam is an interesting resource with information on the secondary structure and family membership of non-coding RNAs (link - http://rfam.xfam.org/)
 * ftp link: ftp://ftp.ebi.ac.uk/pub/databases/Rfam
 * all Rfam database files can be obtained in various SQL file formats such as ddl and others.
 * Rfam files specifying the seed alignments of representative RNAs for different families can be downloaded STOCKHOLM format.
