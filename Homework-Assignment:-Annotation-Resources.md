@@ -14,6 +14,7 @@ Actual time: 15mins
 ## Results
 * Rfam is an interesting resource with information on the function of non-coding RNAs (link - http://rfam.xfam.org/)
 * ftp link: ftp://ftp.ebi.ac.uk/pub/databases/Rfam
+* all Rfam database files can be obtained in various SQL file formats such as ddl and others.
 * Rfam is a database that is periodically updated. It was originally published in 2003 (see references)
 * One example of annotation information provided by Rfam is the clan an or family ncRNA might belong to. For example, snoRNA26, snoRNA27, and other RNAs belong to clan CL00032. 
 
