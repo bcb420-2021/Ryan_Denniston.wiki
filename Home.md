@@ -2,7 +2,7 @@ This is the wiki page for Ryan Denniston where my Course Journal can be found.
 
 # Journal
 
-(https://github.com/bcb420-2021/Ryan_Denniston/wiki/Homework-Assignment:-Annotation-Resources)[Annotation Homework Assignment - March 2]
+[Annotation Homework Assignment - March 2](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Homework-Assignment:-Annotation-Resources)
 
 [Assignment 1 - Initial Data set selection and initial Processing](https://github.com/bcb420-2021/Ryan_Denniston/wiki/A1---Dataset-selection-and-initial-Processing)
 
