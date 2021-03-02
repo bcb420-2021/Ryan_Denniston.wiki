@@ -4,7 +4,7 @@ March 2, 2021
 
 Estimated time: 30mins
 
-Actual time: 15mins
+Actual time: 45mins
 
 ## Objective
 * Find an annotation resource or database for genes other than GO or reactome
