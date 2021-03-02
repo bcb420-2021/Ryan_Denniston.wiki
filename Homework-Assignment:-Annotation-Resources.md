@@ -21,6 +21,7 @@ Actual time: 15mins
 * The most recent version of this database was published in 2019
 
 ## Conclusions
+* STRING is a useful databae for determining proteins that a protein from a protein coding gene may interact with. This is especially useful when the protein of interest has little annotation data associated with it. In this case, the proteins involvement in a process could be inferred through the proteins it interacts with. 
 * some annotation sources are specific to certain types of transcripts
 * some annotation sources may be easier to retrieve data from than others
 
