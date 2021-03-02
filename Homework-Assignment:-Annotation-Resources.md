@@ -1,4 +1,4 @@
-March 2
+March 2, 2021
 
 Estimated time: 30mins
 
@@ -17,6 +17,7 @@ Actual time: 15mins
 
 ## Conclusions
 * some annotation sources are specific to certain types of transcripts
+* some annotation sources may be easier to retrieve data from than others
 
 ## References
 Ensembl. (2021, February). Sources of data for gene annotation. Retrieved March 02, 2021, from https://m.ensembl.org/info/genome/genebuild/annotation_sources.html
