@@ -1,0 +1,24 @@
+March 2
+
+Estimated time: 30mins
+
+Actual time: 15mins
+
+## Objective
+* Find an annotation resource or database for genes other than GO or reactome
+
+## Procedure
+* Searched for gene annotation databases with google
+* examined gene annotation sources listed by ensembl at the following link: https://m.ensembl.org/info/genome/genebuild/annotation_sources.html
+
+## Results
+* Rfam is an interesting resource with information on the function of non-coding RNAs
+* One example of annotation information provided by Rfam is the clan an or family ncRNA might belong to. For example, snoRNA26, snoRNA27, and other RNAs belong to clan CL00032. 
+
+## Conclusions
+* some annotation sources are specific to certain types of transcripts
+
+## References
+Ensembl. (2021, February). Sources of data for gene annotation. Retrieved March 02, 2021, from https://m.ensembl.org/info/genome/genebuild/annotation_sources.html
+
+Griffiths-Jones, S., Bateman, A., Marshall, M., Khanna, A., &amp; Eddy, S. R. (2003). Rfam: An RNA family database. Nucleic Acids Research, 31(1), 439-441. doi:10.1093/nar/gkg006
