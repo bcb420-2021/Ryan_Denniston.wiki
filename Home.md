@@ -2,7 +2,7 @@ This is the wiki page for Ryan Denniston where my Course Journal can be found.
 
 # Journal
 
-[Homework-Assignment: gProfiler - March-9](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Homework-Assignment:-gProfiler---March-9)
+[Homework-Assignment: gProfiler - March 9](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Homework-Assignment:-gProfiler---March-9)
 
 [Annotation Homework Assignment - March 2](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Homework-Assignment:-Annotation-Resources)
 
