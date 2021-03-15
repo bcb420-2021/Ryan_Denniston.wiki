@@ -10,5 +10,5 @@ Actual Time -
 * Identify genes that have significantly different expression levels between treatments
 
 ## Procedure
-
+* Started bcbcont1 container using docker GUI
 
