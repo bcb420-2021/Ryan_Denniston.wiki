@@ -4,7 +4,7 @@ Mar. 14 2021
 
 Estimated Time - 4 hrs
 
-Actual Time - 
+Actual Time - 6 hrs
 
 ## Objective 
 * Identify genes that have significantly different expression levels between treatments
@@ -19,3 +19,20 @@ Actual Time -
 ## Results
 * Heatmap initially shows significant differences between cell types, smaller differences between disease states 
 * 370 DE genes for iPSC cells, 2202 DE genes for NSC cells
+
+# ORA 
+
+Mar 15 - 16
+
+Estimated Time - 5hrs
+
+Actual Time - 8hrs
+
+### Objective
+* Identify pathways with many under of overexpressed genes
+
+### Procedure
+* create Thresholded lists for positively and negatively regulated genes for both NSCs and iPSC
+* use R package gprofiler2 to perform ORA
+
+### Results 
