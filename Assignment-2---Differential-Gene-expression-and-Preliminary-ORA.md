@@ -18,3 +18,4 @@ Actual Time -
 
 ## Results
 * Heatmap initially shows significant differences between cell types, smaller differences between disease states 
+* 370 DE genes for iPSC cells, 2202 DE genes for NSC cells
