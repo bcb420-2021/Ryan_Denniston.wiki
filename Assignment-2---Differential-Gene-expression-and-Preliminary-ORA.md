@@ -34,5 +34,7 @@ Actual Time - 8hrs
 ### Procedure
 * create Thresholded lists for positively and negatively regulated genes for both NSCs and iPSC
 * use R package gprofiler2 to perform ORA
+* only pathways with less than 300 members considered
 
 ### Results 
+* No over-enriched pathways or processes for iPSC cells, 1 pathway over-represented in downregulated(relative to healthy cells) NSC gene set, 36 pathways over-represented for upregulated NSC gene set, and 15 over-represented in combined NSC set.
