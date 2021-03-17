@@ -33,7 +33,7 @@ Estimated Time - 5hrs
 Actual Time - 10hrs
 
 ### Objective
-* Identify pathways with many under of overexpressed genes
+* Identify pathways with many under of over expressed genes
 
 ### Procedure
 * create Thresholded lists for positively and negatively regulated genes for both NSCs and iPSC
@@ -45,4 +45,10 @@ Actual Time - 10hrs
 * original paper mostly talks about pathways and processes with > 300 members, many of which are also present in the ORA when all pathways are included in analysis.
 
 ## Conclusions
-*
+* Results somewhat consistent with original paper, but TGF-B pathways aren't quite the top hits here, though they do show up as very significant.
+
+## References
+
+Ring, K., An, M., Zhang, N., O’Brien, R., Ramos, E., Gao, F., . . . Ellerby, L. (2015). Genomic analysis reveals disruption of striatal neuronal development and therapeutic targets in human huntington’s disease neural stem cells. Stem Cell Reports, 5(6), 1023-1038. doi:10.1016/j.stemcr.2015.11.005
+
+Naphade, S., Embusch, A., Madushani, K. L., Ring, K. L., & Ellerby, L. M. (2018). Altered expression of matrix metalloproteinases and their endogenous inhibitors in a human isogenic stem cell model of huntington’s disease. Frontiers in Neuroscience, 11. doi:10.3389/fnins.2017.00736
