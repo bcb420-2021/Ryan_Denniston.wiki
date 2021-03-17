@@ -4,7 +4,7 @@ Mar. 14 2021
 
 Estimated Time - 4 hrs
 
-Actual Time - 6 hrs
+Actual Time - 8 hrs
 
 ## Objective 
 * Identify genes that have significantly different expression levels between treatments
@@ -20,13 +20,17 @@ Actual Time - 6 hrs
 * Heatmap initially shows significant differences between cell types, smaller differences between disease states 
 * 370 DE genes for iPSC cells, 2202 DE genes for NSC cells
 
+## Conclusions
+*overall expression differences consistent with original papers
+*some MMPs which were reported as DE in one of the original papers have p-values that our too large, though the majority are consistent with the paper
+
 # ORA 
 
 Mar 15 - 16
 
 Estimated Time - 5hrs
 
-Actual Time - 8hrs
+Actual Time - 10hrs
 
 ### Objective
 * Identify pathways with many under of overexpressed genes
@@ -38,3 +42,7 @@ Actual Time - 8hrs
 
 ### Results 
 * No over-enriched pathways or processes for iPSC cells, 1 pathway over-represented in downregulated(relative to healthy cells) NSC gene set, 36 pathways over-represented for upregulated NSC gene set, and 15 over-represented in combined NSC set.
+* original paper mostly talks about pathways and processes with > 300 members, many of which are also present in the ORA when all pathways are included in analysis.
+
+## Conclusions
+*
