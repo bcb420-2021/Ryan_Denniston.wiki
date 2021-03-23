@@ -1,5 +1,7 @@
 # Differential Gene Expression 
 
+[Rmd File](https://github.com/bcb420-2021/Ryan_Denniston/blob/main/BCB420_A2.Rmd)
+
 Mar. 14 2021
 
 Estimated Time - 4 hrs
