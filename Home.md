@@ -9,6 +9,8 @@ This is the wiki page for Ryan Denniston where my Course Journal can be found.
 
 [Assignment 1 - Initial Data set selection and initial Processing](https://github.com/bcb420-2021/Ryan_Denniston/wiki/A1---Dataset-selection-and-initial-Processing)
 
+[General Course Prep and R Refresher Plagiarism Unit](https://github.com/bcb420-2021/Ryan_Denniston/wiki/General-Course-Prep-and-R-Refresher---Plagiarism-Unit)
+
 [Course Set Up](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Course-Set-Up)
 
-[General Course Prep and R Refresher Plagiarism Unit](https://github.com/bcb420-2021/Ryan_Denniston/wiki/General-Course-Prep-and-R-Refresher---Plagiarism-Unit)
+
