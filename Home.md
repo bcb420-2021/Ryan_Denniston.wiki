@@ -2,6 +2,8 @@ This is the wiki page for Ryan Denniston where my Course Journal can be found.
 
 # Journal
 
+[Assignment 3 - Data set Pathway and Network Analysis](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Assignment-3---Data-set-Pathway-and-Network-Analysis)
+
 [Homework Assignment: GSEA - March 23](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Homework-Assignment:-GSEA---March-23)
 
 [Assignment 2 - Differential Gene expression and Preliminary ORA](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Assignment-2---Differential-Gene-expression-and-Preliminary-ORA)
