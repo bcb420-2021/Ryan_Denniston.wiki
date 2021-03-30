@@ -4,7 +4,7 @@ This is the wiki page for Ryan Denniston where my Course Journal can be found.
 
 [Homework Assignment: GSEA - March 23](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Homework-Assignment:-GSEA---March-23)
 
-[Assignment 2 - Assignment 2 - Differential Gene expression and Preliminary ORA](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Assignment-2---Differential-Gene-expression-and-Preliminary-ORA)
+[Assignment 2 - Differential Gene expression and Preliminary ORA](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Assignment-2---Differential-Gene-expression-and-Preliminary-ORA)
 
 [Homework Assignment: gProfiler - March 9](https://github.com/bcb420-2021/Ryan_Denniston/wiki/Homework-Assignment:-gProfiler---March-9)
 
