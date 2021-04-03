@@ -1,1 +1,14 @@
-Mar. 30 -
+## Non-thresholded Gene set Enrichment Analysis
+
+Apr. 2 -
+
+Estimated Time: 6hrs
+
+Actual Time
+
+### Objective
+* Identify enriched pathways among differentially expressed genes 
+
+### Procedure
+* using risserlin/em_base_image
+*
