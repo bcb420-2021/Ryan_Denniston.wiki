@@ -11,4 +11,4 @@ Actual Time
 
 ### Procedure
 * using risserlin/em_base_image
-*
+* wrote DE data from previous assignment to file to be reopened for this assignment
