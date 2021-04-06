@@ -29,5 +29,4 @@ Actual Time
 * Visualize enriched pathways and genes in common between enriched pathways in cytoscape.
 
 ### Procedure
-* downloaded cytoscape 3.8.2 for linux, used docker cp to transfer installation sh file to risserlin/em_base_image container.
-* ran installation script unsupervised with -q argument
+* downloaded cytoscape 3.8.2 
