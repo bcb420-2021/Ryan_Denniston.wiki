@@ -30,5 +30,6 @@ Actual Time
 
 ### Procedure
 * downloaded cytoscape 3.8.2 
-* seems to require actual IP address in localhost field rather than 127.0.0.1
-*
+* initially unsuccessful running cytoscape from docker
+* manually adjusted layout and added node colour legend in cytoscape
+* made theme network by grouping nodes of similar pathways in cytoscape.
