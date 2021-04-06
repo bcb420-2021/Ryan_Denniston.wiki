@@ -30,3 +30,5 @@ Actual Time
 
 ### Procedure
 * downloaded cytoscape 3.8.2 
+* seems to require actual IP address in localhost field rather than 127.0.0.1
+*
