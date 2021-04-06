@@ -4,7 +4,7 @@ Apr. 2 -
 
 Estimated Time: 6hrs
 
-Actual Time
+Actual Time: 6hrs
 
 ### Objective
 * Identify enriched pathways among differentially expressed genes 
