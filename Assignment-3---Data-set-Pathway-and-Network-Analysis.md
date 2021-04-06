@@ -1,6 +1,6 @@
 ## Non-thresholded Gene set Enrichment Analysis
 
-Apr. 2 - Apr. 5
+Apr. 2 - Apr. 5 2021
 
 Estimated Time: 6hrs
 
@@ -16,3 +16,18 @@ Actual Time: 6hrs
 
 ### Results
 * Similar results as with thresholded lists
+
+### Cytoscape Visualization
+
+Apr. 5 - Apr. 6 2021
+
+Estimated Time: 2hrs
+
+Actual Time
+
+### Objective 
+* Visualize enriched pathways and genes in common between enriched pathways in cytoscape.
+
+### Procedure
+* downloaded cytoscape 3.8.2 for linux, used docker cp to transfer installation sh file to risserlin/em_base_image container.
+* ran installation script unsupervised with -q argument
