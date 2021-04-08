@@ -35,7 +35,7 @@ Actual Time: 10hrs
 * made theme network by grouping nodes of similar pathways in cytoscape.
 
 ###Conclusions
-* major network themes are Cholesterol Biosynthesis, Translation, Protein Targeting to ER, and some other
+* major network themes are Cholesterol Biosynthesis, Translation, Protein Targeting to ER, and some others
 
 ## Post Analysis
 
@@ -43,11 +43,20 @@ Apr. 6
 
 Estimated Time: 2hrs
 
-Actual Time:
+Actual Time: 8hrs
 
 ###Objective
 * Create a network of genes in the Cholesterol Biosynthesis GO pathway to 
 
 ### Procedure 
 * installed GeneMania Cytoscape app
-*
+* created gene network for Extracellular Matrix assembly pathway
+* colour nodes by logFC
+* showed only physical interaction, co-expression, and co-localization edges
+* scaled node size by p value, with larger nodes having a smaller p-value
+
+### Results
+*all but 1 gene in ECM pathway downregulated in Huntington's disease samples
+
+### Conclusions
+* ECM pathway strongly downregulated in NSCs with Huntington's disease
